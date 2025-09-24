@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f4f4f4;
+}
+
+.tabela-1 {
+    border-collapse: collapse;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0,0,0.1);
+}
+
+.tabela-1 th {
+    background-color: #00a3d9;
+    color: white;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .tabela-1 td {
+
+    color: rgb(148, 137, 137);
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .tabela-1 tbody tr:nth-child(odd) {
+    background-color: #e4f3fb; /* azul claro */
+  }
+  
+  .tabela-1 tbody tr:nth-child(even) {
+    background-color: #ffffff; /* branco */
+  }
